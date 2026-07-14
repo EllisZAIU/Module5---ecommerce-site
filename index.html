@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SimpleShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <h1 class="logo">SimpleShop</h1>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search products...">
+    </div>
+
+    <div class="category-filter">
+      <label for="categorySelect">Category:</label>
+      <select id="categorySelect">
+        <option value="all">All</option>
+        <!-- Category options are added by script.js -->
+      </select>
+    </div>
+
+    <button id="cartButton" class="cart-button">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+  </header>
+
+  <!-- ===== Product Grid ===== -->
+  <main>
+    <h2 class="section-title">Products</h2>
+    <div id="productGrid" class="product-grid">
+      <!-- Product cards are added here by script.js -->
+      <p id="loadingMessage">Loading products...</p>
+    </div>
+  </main>
+
+  <!-- ===== Cart Panel (hidden until opened) ===== -->
+  <div id="cartOverlay" class="cart-overlay hidden">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="closeCartButton" class="close-button">&times;</button>
+      </div>
+
+      <div id="cartItems" class="cart-items">
+        <!-- Cart line items are added here by script.js -->
+      </div>
+
+      <div class="cart-footer">
+        <p class="cart-total">Total: $<span id="cartTotal">0.00</span></p>
+        <button id="checkoutButton" class="checkout-button">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Built for class demo purposes. Not a real store.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Trail Runner Backpack",
+    "category": "Outdoor",
+    "price": 59.99,
+    "stock": 12,
+    "image": "https://placehold.co/300x300?text=Backpack",
+    "description": "A lightweight 20L backpack built for day hikes and trail runs."
+  },
+  {
+    "id": 2,
+    "name": "Insulated Water Bottle",
+    "category": "Outdoor",
+    "price": 24.5,
+    "stock": 30,
+    "image": "https://placehold.co/300x300?text=Water+Bottle",
+    "description": "Keeps drinks cold for 24 hours or hot for 12 hours."
+  },
+  {
+    "id": 3,
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 79.99,
+    "stock": 8,
+    "image": "https://placehold.co/300x300?text=Earbuds",
+    "description": "Bluetooth earbuds with 6-hour battery life and charging case."
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 89.0,
+    "stock": 5,
+    "image": "https://placehold.co/300x300?text=Keyboard",
+    "description": "Compact 60% mechanical keyboard with hot-swappable switches."
+  },
+  {
+    "id": 5,
+    "name": "Ceramic Coffee Mug",
+    "category": "Home",
+    "price": 14.99,
+    "stock": 40,
+    "image": "https://placehold.co/300x300?text=Mug",
+    "description": "12oz ceramic mug, microwave and dishwasher safe."
+  },
+  {
+    "id": 6,
+    "name": "Desk Plant (Succulent)",
+    "category": "Home",
+    "price": 12.0,
+    "stock": 0,
+    "image": "https://placehold.co/300x300?text=Plant",
+    "description": "Low-maintenance succulent in a small ceramic pot. Currently out of stock."
+  },
+  {
+    "id": 7,
+    "name": "Notebook Set (3-Pack)",
+    "category": "Office",
+    "price": 18.75,
+    "stock": 20,
+    "image": "https://placehold.co/300x300?text=Notebooks",
+    "description": "Set of three 100-page dot-grid notebooks."
+  },
+  {
+    "id": 8,
+    "name": "Desk Lamp",
+    "category": "Office",
+    "price": 34.99,
+    "stock": 15,
+    "image": "https://placehold.co/300x300?text=Desk+Lamp",
+    "description": "Adjustable LED desk lamp with 3 brightness settings."
+  },
+  {
+    "id": 9,
+    "name": "Socks",
+    "category": "Outdoor",
+    "price": 12.99,
+    "stock": 45,
+    "image": "https://placehold.co/300x300?text=Socks",
+    "description": "Dozen socks, (L) Black."
+  },
+    {
+    "id": 10,
+    "name": "Socks (White)",
+    "category": "Outdoor",
+    "price": 12.99,
+    "stock": 2,
+    "image": "https://placehold.co/300x300?text=Socks",
+    "description": "Dozen socks, (M) White Athletic."
+  }
+]
